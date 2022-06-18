@@ -1,4 +1,4 @@
-![React Native](https://www.nicepng.com/ourpic/u2w7e6i1o0q8t4u2_how-react-native-works-react-native-logo-png/)
+![React Native](https://images.app.goo.gl/gBqX7TFhNkCvEW3a7)
 
 ## step 1
 - read through readme file
